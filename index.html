@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Borgaon Gram Panchayat</title>
+    <link rel="icon" type="image/x-icon" href="img/favicon-16x16.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css">
+  </head>
+  <style>
+    :root {
+        --primary-color: #0d1140;
+        --secondary-color: #171b47;
+        --accent-color: #ff6b35;
+        --light-color: #f9f9f9;
+        --dark-color: #333;
+        --text-color: #333;
+        --text-light: #f8f9fa;
+        --border-radius: 8px;
+        --box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        --transition: all 0.3s ease;
+      }
+      </style>   
+
+  <body>
+    <!-- Google Translator -->
+    <div class="google-translator">
+      <div id="google_translate_element"></div>
+    </div>
+
+    <!-- Top Bar -->
+     <div class="top-bar">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-12 col-md-6 text-center text-md-start">
+            <i class="fas fa-landmark"></i> महाराष्ट्र शासन | GOVERNMENT OF MAHARASHTRA
+          </div>
+          <div class="col-12 col-md-6 text-center text-md-end">
+            <span><i class="fas fa-envelope"></i> borgaon183740@gmail.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Logo Header -->
+<div class="logo-header py-3 d-flex justify-content-between align-items-center px-4">
+  <div class="logo-container d-flex align-items-center">
+    <img src="img/main_logo.png" alt="ग्रामपंचायत लोगो" class="logo me-3" />
+    <div class="logo-text">
+      
+      
+    </div>
+  </div>
+  <div class="contact-short d-none d-md-block text-end">
+    
+  </div>
+</div>
+
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark nav-bar">
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html"
+                ><i class="fas fa-home"></i> मुखपृष्ठ</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="members.html"
+                ><i class="fas fa-users"></i> पदाधिकारी</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="villageinfo.html"
+                ><i class="fas fa-info-circle"></i> गावाची माहिती</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="impnumbers.html"
+                ><i class="fas fa-phone-alt"></i> महत्वाचे नंबर</a
+              >
+            </li>
+            <!--  Dropdown Menu -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="yojna.html"
+                id="navbarDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+                onclick="window.location=this.getAttribute('href');"
+              >
+                <i class="fas fa-project-diagram"></i> शासकीय योजना
+              </a>
+              <ul
+                class="dropdown-menu dropdown-menu-custom"
+                aria-labelledby="navbarDropdown"
+              >
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="yojna.html"
+                    >१५ वित्त आयोग</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="jaljeevan.html"
+                    >जल जीवन मिशन</a
+                  >
+                </li>
+
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="pmawas.html"
+                    >प्रधान मंत्री आवास योजना</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="nrega.html"
+                    >महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार हमी योजना</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="tanda_vasti.html"
+                    >तांडा/वस्ती योजना</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="sc_st_development.html"
+                    >अनुसूचीत जाती व नवबौध्द विकास</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="ramaiawas.html"
+                    >रमाई आवास योजना</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="shabriawas.html"
+                    >शबरी आदिवासी घरकुल योजना</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <!-- लाभार्थी रजिस्टर Dropdown Menu -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="beneficiaryDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                <i class="fas fa-user-check"></i> लाभार्थी रजिस्टर
+              </a>
+              <ul
+                class="dropdown-menu dropdown-menu-custom"
+                aria-labelledby="beneficiaryDropdown"
+              >
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="pm_awas.html"
+                    >प्रधानमंत्री आवास योजना</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="shabri_awas.html"
+                    >शबरी आवास योजना</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item dropdown-item-custom"
+                    href="ramai_awas.html"
+                    >रमाई आवास योजना</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="services-for-citizens.html"
+                ><i class="fas fa-user-check"></i> नागरिकांसाठी सेवा</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="tax-collection.html"
+                ><i class="fas fa-money-bill-wave"></i> कर संकलन</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="complain-us.html"
+                ><i class="fas fa-comments"></i> तक्रार द्या</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Marquee -->
+    <div class="marquee">
+      <div class="container">
+        <marquee behavior="scroll" direction="left">
+          <i class="fas fa-bullhorn"></i> ग्रामपंचायत मध्ये स्वच्छता अभियान चालू
+          आहे. सर्व नागरिकांनी सहभागी व्हावे.
+        </marquee>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container mt-4">
+      <!-- Notification -->
+      <div class="notification">
+     <!-- HTML -->
+<hi><i class="fas fa-exclamation-circle red-icon"></i></hi>
+
+        <strong>महत्वाची सूचना :</strong> नवीन जन्म नोंदणी प्रक्रिया ऑनलाईन सुरू
+        झाली आहे.
+      </div>
+
+      <!-- Image Slider -->
+      <div
+        id="mainCarousel"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#mainCarousel"
+            data-bs-slide-to="0"
+            class="active"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#mainCarousel"
+            data-bs-slide-to="1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#mainCarousel"
+            data-bs-slide-to="2"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/gp.jpg" class="d-block w-100" alt="Village Image" />
+            <div class="carousel-caption d-none d-md-block">
+              <h2>बोरगाव ग्रामपंचायत मध्ये आपले स्वागत आहे..</h2>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/gp1.jpg" class="d-block w-100" alt="Community Hall" />
+            <div class="carousel-caption d-none d-md-block">
+              <h2>बोरगाव ग्रामसभा</h2>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="img/schl.jpg" class="d-block w-100" alt="School Image" />
+            <div class="carousel-caption d-none d-md-block">
+              <h2>बोरगाव शाळा</h2>
+            </div>
+          </div>
+          
+          <div class="carousel-item">
+            <img
+              src="img\dharan.jpeg"
+              class="d-block w-100"
+              alt="Water Project"
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h2>बोरगांव धरण</h2>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#mainCarousel"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#mainCarousel"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+
+      <!-- About Section -->
+      <h3 class="section-title">गावा विषयी</h3>
+      <div class="row">
+        <div class="col-md-8">
+          <p style="font-size: 20px; text-align: justify">
+            बोरगाव , ग्रामपंचायत ही नाशिक जिल्हा परिषद, सुरगाणा पंचायत समिती
+            अंतर्गत येणारी एक ग्रामिण स्वराज्य संस्था आहे. गावाची एकूण लोकसंख्या
+            5067 (पुरुष 2588 महिला 2479) असून महाराष्ट्राच्या नाशिक जिल्ह्यातील
+            सुरगाणा तालुक्यात वसलेले एक महत्त्वपूर्ण गाव आहे. हे गाव बोरगाव
+            ग्रामपंचायतीचे मुख्यालय आहे, ज्यामध्ये बोरगाव सह हिरीडपाडा, चिखली,
+            आणि खरुडे या गावांचा समावेश आहे. नाशिक जिल्हा मुख्यालयापासून सुमारे
+            ९० किलोमीटर अंतरावर असलेले हे गाव आदिवासी बहुल भागातील विकास आणि
+            प्रशासनाचे एक केंद्र आहे
+          </p>
+          <p></p>
+          <p style="font-size: 20px; text-align: justify">
+            ग्रामपंचायत यशोगाथा माहिती : पाणी व्यवस्थापन आणि जलसंधारण: अनेक
+            ग्रामपंचायतींनी पाणी टंचाईवर मात करण्यासाठी विहीर पुनर्भरण, पाणलोट
+            क्षेत्र विकास आणि जलसंधारण प्रकल्पांसारखे उपक्रम यशस्वीपणे राबवले
+            आहेत. स्वच्छता अभियान: गावातील स्वच्छता राखण्यासाठी प्रभावी घनकचरा
+            व्यवस्थापन, वैयक्तिक शौचालयांची निर्मिती आणि जनजागृती मोहीम राबवून
+            यश मिळवले आहे. सौरऊर्जेचा वापर: काही ग्रामपंचायतींनी सार्वजनिक दिवे
+            आणि पाण्याच्या पंपासाठी सौरऊर्जेचा वापर करून वीज खर्चात बचत केली
+            आहे. डिजिटल ग्राम: आधुनिक तंत्रज्ञानाचा वापर करून ग्रामपंचायतीचे
+            व्यवहार ऑनलाइन करणे, करवसुली सुलभ करणे आणि नागरिकांना विविध सुविधा
+            डिजिटल माध्यमांद्वारे उपलब्ध करून देणे. शिक्षण आणि आरोग्य सेवा:
+            गावातील मुलांसाठी दर्जेदार शिक्षणाची सोय करणे, अंगणवाड्यांमध्ये
+            सुधारणा करणे आणि आरोग्य शिबिरांचे आयोजन करून लोकांचे आरोग्यमान
+            सुधारणे.
+          </p>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-header">
+              <i class="fas fa-link"></i> महत्वाचे दुवे
+            </div>
+            <div class="card-body">
+              <div class="d-grid gap-2">
+                <a
+                  href="https://www.india.gov.in/"
+                  target="_blank"
+                  class="btn btn-outline-primary btn-lg"
+                  >भारत सरकार</a
+                >
+                <a
+                  href="https://www.maharashtra.gov.in/"
+                  target="_blank"
+                  class="btn btn-outline-primary btn-lg"
+                  >महाराष्ट्र शासन</a
+                >
+                <a
+                  href="https://rdd.maharashtra.gov.in/"
+                  target="_blank"
+                  class="btn btn-outline-primary btn-lg"
+                  >ग्रामीण विकास व पंचायतराज विभाग</a
+                >
+                <a
+                  href="https://nashik.gov.in/"
+                  target="_blank"
+                  class="btn btn-outline-primary btn-lg"
+                  >जिल्हाधिकारी कार्यालय</a
+                >
+                <a
+                  href="https://nashikcitypolice.gov.in/"
+                  target="_blank"
+                  class="btn btn-outline-primary btn-lg"
+                  >नाशिक पोलीस</a
+                >
+                <a
+                  href="https://aaplesarkar.mahaonline.gov.in/"
+                  target="_blank"
+                  class="btn btn-outline-primary btn-lg"
+                  >आपले सरकार सेवा</a
+                >
+                <a
+                  href="https://mahadbt.maharashtra.gov.in/login/login"
+                  target="_blank"
+                  class="btn btn-outline-primary btn-lg"
+                  >महा DBT</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Officers Section -->
+      <div class="container mt-5">
+        <h2 class="section-title text-center mb-4">ग्रामपंचायत अधिकारी</h2>
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <div class="row">
+              <div class="col-md-6 text-center border-end">
+                <img
+                  src="img/officer1.jpeg"
+                  class="officer-img mb-3"
+                  alt="Sarpanch"
+                />
+                <h5 class="card-title">श्री. सुकदेव दगा बागुल</h5>
+                <p class="card-text">ग्रामपंचायत अधिकारी</p>
+                <p class="card-text">
+                  <i class="fas fa-phone"></i><a href="tel:+919022702596">9022702596</a>
+                  
+                </p>
+              </div>
+              <div class="col-md-6 text-center border-end">
+                <img
+                  src="img/sarpanch.jpeg"
+                  class="officer-img mb-3"
+                  alt="Sarpanch"
+                />
+                <h5 class="card-title">श्री. अशोक उत्तम गवळी</h5>
+                <p class="card-text">सरपंच</p>
+                <p class="card-text">
+                  <i class="fas fa-phone"></i><a href="tel:+917350937991">(7350937991</a>/ <a href="tel:+919404208217">9404208217)</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+            <!-- Population-->
+      <div class="container my-5">
+        <div class="row justify-content-center pb-3 mb-4">
+          <div class="col-lg-9 col-xl-8 text-center">
+            <h2 class="fw-bold text-dark mb-2">गावातील लोकसंख्या किती आहे</h2>
+            <hr
+              class="mx-auto"
+              style="
+                width: 60px;
+                height: 3px;
+                background-color: #007bff;
+                border: none;
+              "
+            />
+          </div>
+        </div>
+
+        <div class="row text-center">
+          <div class="col-6 col-md-3 mb-4">
+            <div class="p-3 shadow-sm rounded bg-light">
+              <i class="fas fa-users fa-2x text-primary mb-2"></i>
+              <h4 class="fw-bold mb-0 counter" data-target="1042">0</h4>
+              <p class="mb-0">कुटुंबांची संख्या</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3 mb-4">
+            <div class="p-3 shadow-sm rounded bg-light">
+              <i class="fas fa-users-between-lines fa-2x text-primary mb-2"></i>
+              <h4 class="fw-bold mb-0 counter" data-target="5067">0</h4>
+              <p class="mb-0">लोकसंख्या</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3 mb-4">
+            <div class="p-3 shadow-sm rounded bg-light">
+              <i class="fas fa-male fa-2x text-primary mb-2"></i>
+              <h4 class="fw-bold mb-0 counter" data-target="2588">0</h4>
+              <p class="mb-0">पुरुष</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3 mb-4">
+            <div class="p-3 shadow-sm rounded bg-light">
+              <i class="fas fa-female fa-2x text-primary mb-2"></i>
+              <h4 class="fw-bold mb-0 counter" data-target="2479">0</h4>
+              <p class="mb-0">महिला</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Gallery Section -->
+      <div class="container mt-5">
+        <h3 class="section-title">चित्रदालन</h3>
+        <div
+          class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3"
+          id="gallery"
+        >
+          <div class="col">
+            <div class="card gallery-card position-relative">
+              <img
+                src="img/dharan.jpeg"
+                class="card-img-top gallery-img"
+                alt="Image 1"
+                data-caption="बोरगांव धरण"
+              />
+              <div class="hover-caption">Click to zoom</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card gallery-card position-relative">
+              <img
+                src="img/mandir.jpeg"
+                class="card-img-top gallery-img"
+                alt="Image 2"
+                data-caption="हनुमान मंदिर बोरगांव"
+              />
+              <div class="hover-caption">Click to zoom</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card gallery-card position-relative">
+              <img
+                src="img/gp.jpg"
+                class="card-img-top gallery-img"
+                alt="Image 3"
+                data-caption="ग्रामपंचायत कार्यालय"
+              />
+              <div class="hover-caption">Click to zoom</div>
+            </div>
+          </div>
+           <div class="col">
+            <div class="card gallery-card position-relative">
+              <img
+                src="img/schl.jpg"
+                class="card-img-top gallery-img"
+                alt="Image 3"
+                data-caption="बोरगाव शाळा"
+              />
+              <div class="hover-caption">Click to zoom</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card gallery-card position-relative">
+              <img
+                src="img/gp1.jpg"
+                class="card-img-top gallery-img"
+                alt="Image 4"
+                data-caption="ग्रामपंचायत  सभा"
+              />
+              <div class="hover-caption">Click to zoom</div>
+            </div>
+          </div>
+        </div>
+
+        <!--
+         <div
+          class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3 d-none mt-3"
+          id="moreImages"
+        >
+          
+          <div class="col">
+            <div class="card gallery-card position-relative">
+              <img
+                src="img/gl6.png"
+                class="card-img-top gallery-img"
+                alt="Image 6"
+                data-caption="प्राथमिक शाळा"
+              />
+              <div class="hover-caption">Click to zoom</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card gallery-card position-relative">
+              <img
+                src="img/gl7.png"
+                class="card-img-top gallery-img"
+                alt="Image 7"
+                data-caption="घंटागाडी"
+              />
+              <div class="hover-caption">Click to zoom</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card gallery-card position-relative">
+              <img
+                src="img/gl8.png"
+                class="card-img-top gallery-img"
+                alt="Image 8"
+                data-caption="जॅकवेल"
+              />
+              <div class="hover-caption">Click to zoom</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card gallery-card position-relative">
+              <img
+                src="img/gl9.png"
+                class="card-img-top gallery-img"
+                alt="Image 8"
+                data-caption="ग्रामपंचायत कार्यालय सोलर"
+              />
+              <div class="hover-caption">Click to zoom</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card gallery-card position-relative">
+              <img
+                src="img/gl10.png"
+                class="card-img-top gallery-img"
+                alt="Image 8"
+                data-caption="जॅकवेल सोलर"
+              />
+              <div class="hover-caption">Click to zoom</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card gallery-card position-relative">
+              <img
+                src="img/gl11.png"
+                class="card-img-top gallery-img"
+                alt="Image 8"
+                data-caption="मेन रोड"
+              />
+              <div class="hover-caption">Click to zoom</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card gallery-card position-relative">
+              <img
+                src="img/gl12.png"
+                class="card-img-top gallery-img"
+                alt="Image 8"
+                data-caption="दलित वस्ती सभागृह"
+              />
+              <div class="hover-caption">Click to zoom</div>
+            </div>
+          </div>
+        </div>
+        -->
+        <div class="text-center mt-3">
+          <button class="btn btn-primary" id="seeMoreBtn">See More</button>
+        </div>
+      </div>
+      <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div class="modal-content position-relative p-0">
+            <button
+              type="button"
+              class="btn-close position-absolute top-0 end-0 m-3"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+            <img id="modalImage" class="img-fluid rounded" alt="Full Size" />
+            <div
+              id="modalCaption"
+              class="text-center p-2 bg-dark text-white"
+            ></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Icon Carousel -->
+      <div class="container mt-4">
+        <div class="icon-carousel">
+          <div class="icon-track">
+            <img src="img/sc1.png" alt="Icon 1" class="carousel-icon" />
+            <img src="img/sc2.png" alt="Icon 2" class="carousel-icon" />
+            <img src="img/sc3.png" alt="Icon 3" class="carousel-icon" />
+            <img src="img/sc4.png" alt="Icon 4" class="carousel-icon" />
+            <img src="img/sc5.png" alt="Icon 5" class="carousel-icon" />
+            <img src="img/sc6.png" alt="Icon 6" class="carousel-icon" />
+            <img src="img/sc7.png" alt="Icon 7" class="carousel-icon" />
+            <img src="img/sc8.png" alt="Icon 8" class="carousel-icon" />
+            <img src="img/sc9.png" alt="Icon 9" class="carousel-icon" />
+            <img src="img/sc10.png" alt="Icon 10" class="carousel-icon" />
+            <img src="img/sc11.png" alt="Icon 11" class="carousel-icon" />
+            <img src="img/sc12.png" alt="Icon 12" class="carousel-icon" />
+            <img src="img/sc1.png" alt="Icon 1" class="carousel-icon" />
+            <img src="img/sc2.png" alt="Icon 2" class="carousel-icon" />
+            <img src="img/sc3.png" alt="Icon 3" class="carousel-icon" />
+            <img src="img/sc4.png" alt="Icon 4" class="carousel-icon" />
+            <img src="img/sc5.png" alt="Icon 5" class="carousel-icon" />
+            <img src="img/sc6.png" alt="Icon 6" class="carousel-icon" />
+            <img src="img/sc7.png" alt="Icon 7" class="carousel-icon" />
+            <img src="img/sc8.png" alt="Icon 8" class="carousel-icon" />
+            <img src="img/sc9.png" alt="Icon 9" class="carousel-icon" />
+            <img src="img/sc10.png" alt="Icon 10" class="carousel-icon" />
+            <img src="img/sc11.png" alt="Icon 11" class="carousel-icon" />
+            <img src="img/sc12.png" alt="Icon 12" class="carousel-icon" />
+          </div>
+        </div>
+      </div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <!-- About Section -->
+      <div class="col-md-4 mb-4">
+        <h5>ग्रामपंचायतीची माहिती</h5>
+        <p>
+          नाव: बोरगाव <br>
+          स्थापना: 02 ऑक्टोबर 1959 <br>
+          Email: borgaon183740@gmail.com <br>
+          सेन्सस कोड: 549697 <br>
+          तालुका पासून अंतर: 18 कि.मी. <br>
+          जिल्हा मुख्यालयापासून अंतर: 82 कि.मी.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h5>द्रुत लिंक</h5>
+        <div class="quick-links">
+          <a href="index.html"><i class="fas fa-angle-right"></i> मुख्य पृष्ठ</a>
+          <a href="#"><i class="fas fa-angle-right"></i> ग्रामपंचायती विषयी</a>
+          <a href="#"><i class="fas fa-angle-right"></i> आर्थिक माहिती</a>
+          <a href="#"><i class="fas fa-angle-right"></i> योजना व कामे</a>
+          <a href="#"><i class="fas fa-angle-right"></i> ऑनलाइन सेवा</a>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-4 mb-4">
+        <h5>संपर्क</h5>
+        <p><i class="fas fa-map-marker-alt"></i> ग्रामपंचायत बोरगाव, ता. सुरगाणा, जि. नाशिक, पिन: 422211</p>
+        <p><i class="fas fa-envelope"></i><a href="mailto:borgaon183740@gmail.com">borgaon183740@gmail.com</a></p>
+        <p><i class="fas fa-phone-alt"></i><a href="tel:+91 9022702596">9022702596</a></p>
+      </div>
+    </div>
+
+    <hr class="footer-divider">
+
+    <!-- Copyright -->
+    <div class="row">
+        <div class="col text-center">
+         <p class="mb-0">
+      © 2025 बोरगाव ग्रामपंचायत. सर्व हक्क राखीव. <br>
+      Design & Developed by 
+      <a href="https://kumiradiinfotech.com/">KUMIRADI INFOTECH</a> 7507962607
+    </p>
+    <!-- Horizontal line below the link -->
+    <hr style="border: 1px solid rgba(255, 255, 255, 0.3); width: 80%; margin: 10px auto;">
+  </div>
+</div>
+
+  </div>
+</footer>
+
+      <!-- GIGW Compliance Button -->
+      <div class="gigw-compliance" id="gigwButton">
+        <i class="fas fa-universal-access"></i>
+      </div>
+
+      <!-- Accessibility Panel -->
+      <div class="accessibility-panel" id="accessibilityPanel">
+        <button id="increaseText">
+          <i class="fas fa-text-height"></i> Increase Text Size
+        </button>
+        <button id="decreaseText">
+          <i class="fas fa-text-height"></i> Decrease Text Size
+        </button>
+        <button id="resetText">
+          <i class="fas fa-undo"></i> Reset Text Size
+        </button>
+        <button id="toggleDarkMode">
+          <i class="fas fa-moon"></i> Toggle Dark Mode
+        </button>
+        <button id="readAloud">
+          <i class="fas fa-volume-up"></i> Read Aloud
+        </button>
+        <button id="stopReading">
+          <i class="fas fa-stop"></i> Stop Reading
+        </button>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// ---------------- Google Translator ----------------
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement(
+    {
+      pageLanguage: "mr",
+      includedLanguages: "mr,en,hi",
+      layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+    },
+    "google_translate_element"
+  );
+}
+
+// ---------------- Visitor Counter ----------------
+function updateVisitorCounter() {
+  if (localStorage.getItem("visits")) {
+    let visits = parseInt(localStorage.getItem("visits")) + 1;
+    localStorage.setItem("visits", visits);
+    document.getElementById("visitorCounter").innerText = visits;
+  } else {
+    localStorage.setItem("visits", 1);
+    document.getElementById("visitorCounter").innerText = 1;
+  }
+}
+document.addEventListener("DOMContentLoaded", updateVisitorCounter);
+
+// ---------------- Counter Animation ----------------
+function animateCounters() {
+  const counters = document.querySelectorAll(".counter");
+  const duration = 2500;
+  const interval = 50;
+
+  counters.forEach((counter) => {
+    const target = +counter.getAttribute("data-target");
+    const steps = duration / interval;
+    const increment = target / steps;
+    let current = 0;
+
+    const timer = setInterval(() => {
+      current += increment;
+      if (current >= target) {
+        counter.innerText = target;
+        clearInterval(timer);
+      } else {
+        counter.innerText = Math.floor(current);
+      }
+    }, interval);
+  });
+}
+document.addEventListener("DOMContentLoaded", animateCounters);
+
+// ---------------- Gallery Modal ----------------
+document.addEventListener("DOMContentLoaded", function () {
+  const galleryImages = document.querySelectorAll(".gallery-img");
+  const modalImage = document.getElementById("modalImage");
+  const modalCaption = document.getElementById("modalCaption");
+  const imageModal = new bootstrap.Modal(document.getElementById("imageModal"));
+
+  galleryImages.forEach((image) => {
+    image.addEventListener("click", function () {
+      modalImage.src = this.src;
+      modalCaption.innerText = this.dataset.caption;
+      imageModal.show();
+    });
+  });
+
+  // ---------------- See More Button ----------------
+  const seeMoreBtn = document.getElementById("seeMoreBtn");
+  const moreImages = document.getElementById("moreImages");
+
+  if (seeMoreBtn && moreImages) {
+    seeMoreBtn.addEventListener("click", () => {
+      if (moreImages.classList.contains("d-none")) {
+        moreImages.classList.remove("d-none");
+        seeMoreBtn.innerText = "See Less";
+      } else {
+        moreImages.classList.add("d-none");
+        seeMoreBtn.innerText = "See More";
+      }
+    });
+  }
+});
+
+// ---------------- Accessibility Panel ----------------
+const gigwButton = document.getElementById("gigwButton");
+const accessibilityPanel = document.getElementById("accessibilityPanel");
+
+gigwButton.addEventListener("click", () => {
+  accessibilityPanel.classList.toggle("active");
+});
+
+let currentSize = 100;
+
+document.getElementById("increaseText").addEventListener("click", () => {
+  currentSize += 10;
+  document.body.style.fontSize = currentSize + "%";
+});
+
+document.getElementById("decreaseText").addEventListener("click", () => {
+  currentSize -= 10;
+  document.body.style.fontSize = currentSize + "%";
+});
+
+document.getElementById("resetText").addEventListener("click", () => {
+  currentSize = 100;
+  document.body.style.fontSize = "100%";
+});
+
+document.getElementById("toggleDarkMode").addEventListener("click", () => {
+  document.body.classList.toggle("dark-mode");
+});
+
+// ---------------- Text-to-Speech ----------------
+let synth = window.speechSynthesis;
+let utterance;
+
+document.getElementById("readAloud").addEventListener("click", () => {
+  let text = document.body.innerText;
+  if (synth.speaking) synth.cancel();
+  utterance = new SpeechSynthesisUtterance(text);
+  synth.speak(utterance);
+});
+
+document.getElementById("stopReading").addEventListener("click", () => {
+  if (synth.speaking) synth.cancel();
+});
+
+</script>
+
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  </body>
+</html>
